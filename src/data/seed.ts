@@ -1,7 +1,12 @@
 import type { Client, Member, Project, TimeEntry } from './types';
 
 /**
- * Mock data for a freelancer roughly three weeks into using Focus.
+ * Mock data for a freelancer a few weeks into using Focus, deliberately light.
+ *
+ * Volume is kept low on purpose: the prototype argues about week-one users, and a
+ * calendar packed wall-to-wall with eleven-hour days contradicts that before anyone
+ * reads a number. Entries also stop at `today` — logging time into next Thursday is
+ * not a thing that happens.
  *
  * The numbers are tuned, not random. The demo has to make one thing visible cold:
  * the clients with the best headline rates are not the clients paying best per hour,
@@ -33,7 +38,7 @@ const rand = mulberry32(20260727);
  * The mock reporting window. Declared before the day list because entry generation
  * derives from it — the two must not drift apart.
  */
-export const defaultRange = { start: '2026-07-06', end: '2026-07-31' };
+export const defaultRange = { start: '2026-07-06', end: '2026-07-28' };
 
 /** "Now" for the prototype — the point the revenue chart stops drawing at. */
 export const today = '2026-07-28';
@@ -305,22 +310,22 @@ const specs: ProjectSpec[] = [
   // doing the billable work, and nothing in Focus currently shows that.
   {
     project: { id: 'p1', name: 'Design system', clientId: 'c1', swatch: 1, estimatedHours: 40 },
-    billableHours: 34,
-    unbilledHours: 2.5,
+    billableHours: 15,
+    unbilledHours: 1.25,
     subShare: 0.25,
     subUnbilledShare: 0.1,
   },
   {
     project: { id: 'p2', name: 'Marketing site refresh', clientId: 'c1', swatch: 3 },
-    billableHours: 12.5,
-    unbilledHours: 1,
+    billableHours: 5.5,
+    unbilledHours: 0.5,
   },
 
   // Referral project work — highest headline rate, still clean.
   {
     project: { id: 'p3', name: 'Patient portal', clientId: 'c2', swatch: 4, estimatedHours: 60 },
-    billableHours: 41,
-    unbilledHours: 4,
+    billableHours: 18,
+    unbilledHours: 1.75,
     subShare: 0.35,
     subUnbilledShare: 0.2,
   },
@@ -328,24 +333,24 @@ const specs: ProjectSpec[] = [
   // Enterprise cold outreach — best rate on paper, buried in meetings.
   {
     project: { id: 'p4', name: 'Fleet dashboard', clientId: 'c3', swatch: 2, estimatedHours: 50 },
-    billableHours: 34,
-    unbilledHours: 9.5,
+    billableHours: 15,
+    unbilledHours: 4.25,
     overheadPool: skew(MEETINGS, [...COMMS, ...ADMIN]),
     subShare: 0.5,
     subUnbilledShare: 0.1,
   },
   {
     project: { id: 'p5', name: 'Stakeholder workshops', clientId: 'c3', swatch: 5 },
-    billableHours: 7,
-    unbilledHours: 4.5,
+    billableHours: 5,
+    unbilledHours: 3,
     overheadPool: skew(MEETINGS, ADMIN),
   },
 
   // Platform work — small tickets, constant interruption.
   {
     project: { id: 'p6', name: 'Campaign landing pages', clientId: 'c4', swatch: 6 },
-    billableHours: 19,
-    unbilledHours: 5.5,
+    billableHours: 8.5,
+    unbilledHours: 2.5,
     overheadPool: skew(COMMS, [...REVISIONS, ...ADMIN]),
     subShare: 0.6,
     subUnbilledShare: 0.2,
@@ -359,28 +364,28 @@ const specs: ProjectSpec[] = [
       name: 'Shopfront redesign',
       clientId: 'c5',
       swatch: 2,
-      fixedFee: 2400,
-      estimatedHours: 30,
+      fixedFee: 1080,
+      estimatedHours: 14,
       startDate: '2026-07-06',
-      endDate: '2026-07-31',
+      endDate: '2026-07-24',
     },
-    billableHours: 31,
-    unbilledHours: 6.5,
+    billableHours: 14,
+    unbilledHours: 3,
     overheadPool: skew(REVISIONS, [...COMMS, ...MEETINGS]),
   },
 
   // Brand new — deliberately under the provisional threshold.
   {
     project: { id: 'p8', name: 'Brand refresh', clientId: 'c6', swatch: 5 },
-    billableHours: 5.5,
-    unbilledHours: 0.75,
+    billableHours: 2.5,
+    unbilledHours: 0.25,
   },
 
   // Archived client retains its history.
   {
     project: { id: 'p9', name: 'Product photography site', clientId: 'c7', swatch: 3 },
-    billableHours: 22,
-    unbilledHours: 2.5,
+    billableHours: 10,
+    unbilledHours: 1.25,
   },
 
   // Own admin, no client and no rate. Exists so the table has to handle the case
@@ -389,7 +394,7 @@ const specs: ProjectSpec[] = [
   {
     project: { id: 'p10', name: 'Admin & invoicing', swatch: 4 },
     billableHours: 0,
-    unbilledHours: 4.5,
+    unbilledHours: 2,
     overheadPool: skew(ADMIN, COMMS),
   },
 ];
