@@ -1,0 +1,103 @@
+.toolbar-note {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.search-input {
+  width: 200px;
+  padding: 5px 10px;
+}
+
+/* Rows */
+.client-row {
+  cursor: pointer;
+  transition: background 100ms ease;
+}
+
+.client-row:hover {
+  background: var(--accent-softer);
+}
+
+.client-cell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.client-glyph {
+  color: var(--swatch-2);
+  flex: 0 0 auto;
+}
+
+.client-name {
+  font-weight: 700;
+  color: var(--swatch-2);
+}
+
+.col-num {
+  text-align: right;
+}
+
+.col-rate {
+  width: 165px;
+}
+
+.col-attrs {
+  width: 250px;
+}
+
+.attr-list {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.attr-more {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+/* Overhead — the "how much headache" column */
+.overhead-value {
+  display: block;
+  font-weight: 700;
+}
+
+.overhead-value.is-heavy {
+  color: var(--warn);
+}
+
+.overhead-kind {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.rate-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+}
+
+.rate-value {
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+/* The drop from headline rate to real rate is the finding — it gets the colour. */
+.rate-gap {
+  font-size: var(--text-sm);
+  color: var(--warn);
+  font-weight: 700;
+  text-decoration: line-through;
+  text-decoration-color: var(--ink-300);
+}
+
+@media (max-width: 900px) {
+  .col-attrs {
+    display: none;
+  }
+}

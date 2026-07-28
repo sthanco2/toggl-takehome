@@ -1,0 +1,253 @@
+.detail {
+  padding: 0 24px;
+}
+
+.detail .panel-head {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--text-secondary);
+  padding: 4px 8px 4px 4px;
+  border-radius: var(--radius);
+  margin: 16px 0 0 -4px;
+}
+
+.back-link:hover {
+  background: var(--ink-100);
+  color: var(--text-primary);
+}
+
+.detail-head {
+  align-items: flex-start;
+}
+
+.detail-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.archived-badge {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--ink-100);
+  border-radius: var(--radius-full);
+  padding: 2px 9px;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+/* Headline rate panel */
+.rate-panel {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.85fr) 1.15fr;
+  gap: 36px;
+  align-items: center;
+  border: 1px solid var(--plum-200);
+  background: var(--accent-softer);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+}
+
+.rate-panel-label {
+  display: flex;
+  align-items: center;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--plum-800);
+}
+
+.rate-headline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.rate-big {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--plum-900);
+  line-height: 1.1;
+}
+
+.rate-note {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-top: 6px;
+  max-width: 36ch;
+}
+
+.rate-note strong {
+  color: var(--text-primary);
+}
+
+.breakdown-legend {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.legend-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-top: 5px;
+  flex: 0 0 auto;
+}
+
+.legend-swatch.is-billed {
+  background: var(--ink-300);
+}
+
+.legend-swatch.is-unbilled {
+  background: var(--warn);
+}
+
+.legend-value {
+  display: block;
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.legend-label {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Cards */
+.card + .card,
+.unbilled-card + .card {
+  margin-top: 16px;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.card-title {
+  font-size: var(--text-base);
+}
+
+.card-sub {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.card-note {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  padding: 12px 16px 4px;
+}
+
+/* Project table */
+.project-table th {
+  text-align: left;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.project-table td {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--ink-100);
+}
+
+.project-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.project-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fee-pill {
+  background: var(--ink-100);
+  font-size: var(--text-xs);
+}
+
+.col-strong {
+  font-weight: 700;
+}
+
+.is-over {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.swatch-1 { color: var(--swatch-1); }
+.swatch-2 { color: var(--swatch-2); }
+.swatch-3 { color: var(--swatch-3); }
+.swatch-4 { color: var(--swatch-4); }
+.swatch-5 { color: var(--swatch-5); }
+.swatch-6 { color: var(--swatch-6); }
+
+.notes-body {
+  padding: 14px 16px;
+  color: var(--text-secondary);
+}
+
+.compare-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 18px;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.compare-link:hover {
+  background: var(--accent-softer);
+}
+
+@media (max-width: 1000px) {
+  .rate-panel {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .unbilled-list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -22,6 +22,7 @@ A frontend-only working prototype that redesigns one specific piece of the Toggl
 ## Structure
 
 - `docs/brief.md` — the assignment brief, verbatim
+- `docs/product-thinking.md` — the lean-product reasoning behind the scope decision (persona, need, value prop, feature cuts) — read this before proposing scope changes
 - `docs/` — insights writeup, deliverable notes, wireframes/reasoning docs go here
 - `notes/assumptions.md` — running list of assumptions made about Toggl Focus product behavior
 - `src/` — the prototype (standard Vite React app layout)

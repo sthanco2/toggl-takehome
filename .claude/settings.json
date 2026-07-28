@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.capterra.com)",
+      "WebFetch(domain:www.g2.com)",
+      "Bash(sed -i '' \"s|'./src/data/|'/Users/tatehancock/Documents/toggl-assignment/src/data/|g\" /private/tmp/claude-501/-Users-tatehancock-Documents-toggl-assignment/32994491-70c6-474e-ab8f-2731a992b76f/scratchpad/check.ts)",
+      "Bash(npx tsx *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(npx oxlint *)",
+      "Bash(curl -s -o /dev/null -w \"dev server HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"dev HTTP %{http_code}\\\\n\" http://localhost:5173/)"
+    ]
+  }
+}

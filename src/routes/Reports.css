@@ -1,0 +1,568 @@
+.report-body {
+  padding: 0 24px;
+}
+
+/* Filter row, matching the real report's "Member is X · + Filter · Reset" */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 24px 14px;
+  flex-wrap: wrap;
+}
+
+.filter-menu-wrap {
+  position: relative;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 6px 5px 10px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--plum-800);
+  font-weight: 700;
+  font-size: var(--text-sm);
+}
+
+.filter-chip svg {
+  flex: 0 0 auto;
+}
+
+.filter-chip-clear {
+  display: inline-flex;
+  color: var(--plum-700);
+  padding: 3px;
+  border-radius: var(--radius-full);
+}
+
+.filter-chip-clear:hover {
+  background: var(--plum-200);
+}
+
+.filter-reset {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--text-secondary);
+  padding: 5px 8px;
+  border-radius: var(--radius);
+}
+
+.filter-reset:hover {
+  background: var(--ink-100);
+  color: var(--text-primary);
+}
+
+/* View switcher */
+.switcher-wrap {
+  position: relative;
+}
+
+.switcher-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+}
+
+.switcher-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 215px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 6px;
+  z-index: 21;
+}
+
+.switcher-heading {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  padding: 6px 8px;
+}
+
+.switcher-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 7px 8px;
+  border-radius: var(--radius);
+  text-align: left;
+}
+
+.switcher-item:hover {
+  background: var(--ink-100);
+}
+
+.switcher-item svg {
+  color: var(--ink-700);
+  flex: 0 0 auto;
+}
+
+.switcher-label {
+  flex: 1;
+}
+
+.switcher-item.is-active {
+  font-weight: 700;
+}
+
+.switcher-check {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Stat row */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.stat {
+  padding: 16px 20px;
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stat:first-child {
+  border-left: none;
+}
+
+.stat-label {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.stat-value {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.stat-note {
+  font-size: var(--text-lg);
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Cards */
+.report-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+
+.report-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.report-card-title {
+  display: flex;
+  align-items: center;
+  font-size: var(--text-base);
+  margin-bottom: 14px;
+}
+
+.report-card-head .report-card-title {
+  margin-bottom: 0;
+}
+
+.breakdown-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.control-static {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--text-secondary);
+  padding: 6px 0;
+}
+
+.control-label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+.control-select {
+  border: none;
+  background: none;
+  font-weight: 700;
+  padding: 0;
+  cursor: pointer;
+}
+
+.control-select:focus {
+  outline: none;
+}
+
+/* Chart */
+.util-chart {
+  position: relative;
+  height: 150px;
+}
+
+.util-chart svg {
+  width: 100%;
+  height: 100%;
+}
+
+.chart-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart-area {
+  fill: var(--plum-050);
+  stroke: none;
+}
+
+.chart-target {
+  stroke: var(--plum-300);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart-target-label {
+  position: absolute;
+  top: 14%;
+  right: 0;
+  font-size: var(--text-sm);
+  color: var(--accent);
+  background: var(--white);
+  padding-left: 6px;
+}
+
+/* Utilization table */
+.util-table th,
+.rate-table th {
+  text-align: left;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.util-table td,
+.rate-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--ink-100);
+  vertical-align: middle;
+}
+
+.util-table tbody tr:last-child td,
+.rate-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.util-table th:first-child,
+.util-table td:first-child,
+.rate-table th:first-child,
+.rate-table td:first-child {
+  padding-left: 0;
+}
+
+.util-table th:last-child,
+.util-table td:last-child,
+.rate-table th:last-child,
+.rate-table td:last-child {
+  padding-right: 0;
+}
+
+.util-table th.th-right .tip,
+.rate-table th.th-right .tip {
+  vertical-align: baseline;
+}
+
+/* Utilization grid: one column per period, then a total with its bar */
+.util-table .col-member {
+  width: 30%;
+  min-width: 200px;
+}
+
+.util-table .col-total {
+  width: 190px;
+}
+
+.period-label {
+  display: block;
+}
+
+.period-sub {
+  display: block;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--text-muted);
+}
+
+/* Below target reads in red, matching the legend. Above target stays plain. */
+.is-below-target {
+  color: var(--bad);
+}
+
+.member-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-sm);
+  background: var(--ink-150);
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+
+.avatar-sm {
+  width: 20px;
+  height: 20px;
+}
+
+.member-name {
+  display: block;
+  font-weight: 700;
+}
+
+.member-sub {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.util-total {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.util-bar-track {
+  display: block;
+  width: 100%;
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--ink-200);
+  overflow: hidden;
+}
+
+.util-bar {
+  display: block;
+  height: 100%;
+  background: var(--good);
+  border-radius: var(--radius-full);
+}
+
+.util-bar.is-below {
+  background: var(--bad);
+}
+
+.report-legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin-top: 12px;
+}
+
+.report-legend.is-centered {
+  justify-content: center;
+}
+
+.legend-key {
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  border-radius: var(--radius-full);
+  background: var(--bad);
+}
+
+/* Effective rate table */
+.rate-table {
+  table-layout: fixed;
+}
+
+.rate-table .col-tree {
+  width: 30%;
+  min-width: 220px;
+}
+
+.rate-row.is-parent {
+  cursor: pointer;
+  background: var(--bg-subtle);
+}
+
+.rate-row.is-parent:hover {
+  background: var(--ink-100);
+}
+
+.rate-row.is-parent td {
+  font-weight: 700;
+}
+
+.rate-row.is-linked {
+  cursor: pointer;
+}
+
+.rate-row.is-child:hover {
+  background: var(--accent-softer);
+}
+
+/*
+ * Flex inside a table cell needs an explicit min-width:0 on the growing child,
+ * otherwise the label refuses to shrink and pushes the row past its column.
+ */
+.rate-table td.col-tree {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 46px;
+}
+
+.rate-table td.col-tree > svg {
+  flex: 0 0 auto;
+}
+
+.tree-toggle {
+  display: inline-flex;
+  color: var(--text-secondary);
+  flex: 0 0 auto;
+}
+
+.tree-indent {
+  width: 20px;
+  flex: 0 0 auto;
+}
+
+.row-label {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.row-label.is-strong {
+  font-weight: 700;
+}
+
+.row-count {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.rate-table .provisional {
+  flex: 0 0 auto;
+}
+
+.is-unbilled {
+  color: var(--warn);
+}
+
+.fee-flag {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* The drop from billed to effective is the finding, so effective carries the weight. */
+.effective-rate {
+  font-weight: 700;
+  color: var(--plum-900);
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.effective-rate.is-heavy {
+  color: var(--bad);
+}
+
+.rate-row.is-parent .effective-rate {
+  font-size: var(--text-lg);
+}
+
+.no-rate {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: var(--text-muted);
+}
+
+.no-rate-hint {
+  font-size: var(--text-xs);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.muted-dash {
+  color: var(--ink-300);
+}
+
+.swatch-1 { color: var(--swatch-1); }
+.swatch-2 { color: var(--swatch-2); }
+.swatch-3 { color: var(--swatch-3); }
+.swatch-4 { color: var(--swatch-4); }
+.swatch-5 { color: var(--swatch-5); }
+.swatch-6 { color: var(--swatch-6); }
+
+@media (max-width: 1100px) {
+  .stat-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat:nth-child(3) {
+    border-left: none;
+  }
+
+  .stat:nth-child(n + 3) {
+    border-top: 1px solid var(--border);
+  }
+}

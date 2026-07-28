@@ -1,0 +1,38 @@
+*Keep this handy and reread it once you start working.*
+
+You’ll soon work on the home assignment. Your 24-hour window starts as soon as you start the assessment and open the brief, so this guide is meant to help you use that time on the work itself, not on figuring out what we expect.
+
+## Do now, before the clock starts
+
+- **The assignment touches on Toggl Focus: use it, it’s free**. Familiarise yourself with the web app before starting the timer so you can use the assessment time for the actual work rather than first-time exploration. Firsthand product experience is the single biggest differentiator.
+- **Get comfortable with an AI build tool** (Lovable, v0, Bolt, Cursor, Claude Code…). Mid-assignment is a bad time to learn one. And at Toggl, AI-prototyping is a must-have skill for a PM.
+
+## Once you have the brief
+
+- **Read it twice.** The brief is specific about the improvement we want, who it’s for, and what to submit. Answering exactly that is half the work.
+- **Check your assumptions in the app.** Don’t rely on AI’s claims about our product. Verify them yourself before building on thßem.
+
+## The prototype
+
+- 🔑 The prototype is the **most important deliverable and the main decision point in this assignment**. If the prototype does not meet the bar, we will not move forward, even if the rationale, metrics, video, or written explanation are strong.
+- We use it to assess your product judgment, scope control, UX instincts, attention to detail, and ability to turn an idea into a convincing, usable product experience.
+- It’s not just there to explain your idea. It should show us how the real product experience should **look, feel, and behave**. We will assess it as a product experience: how clear it is, how cluttered or focused it feels, how smooth the UX is, how well it fits into Toggl Focus, and how much attention to detail you bring to the interaction, copy, layout, and edge cases.
+- "Working prototype" = **a real interactive app in the browser** — not slides, static mockups, a Figma click-through, or a simulation.
+- Mock data, no backend, dead links to the rest of the app: all fine. Buttons inside **your** feature should actually work.
+- **We open it cold, before your video.** Its value should be obvious in a minute, without narration. Simple and focused beats feature-packed.
+- Build it **into the existing experience**, not as a disconnected standalone space.
+- Deploy to a link and test it. If we can open it, we can judge it.
+- 💡**Avoid submitting the obvious first AI-generated answer.** For example, several candidates have landed on a very similar “review today / categorize logged time” flow. The problem makes sense, so we are not saying you cannot work on it, but if you choose a common direction, your execution, product thinking, and trade-offs need to be clearly stronger and more personal than a generic AI suggestion.
+
+## The video
+
+- **Demo the prototype** — show us the thing itself, not just yourself or slides. Camera on, real screen recording, within the time limit.
+- **Own your scope.** Cutting things is expected — say "I chose to focus on X" once, confidently, and move on.
+
+## AI
+
+Use as much as you want. We grade **what you added on top** — where your thinking came in, where you disagreed with AI. Keep in mind that AI’s first answer tends to be the same for everyone. Your judgment is what makes the work yours.
+
+---
+
+*What sets a submission apart: one insight that makes us think "I wouldn't have seen that." The rest — what you pick, what you build, what you cut, how you'd measure it — is the assignment.*

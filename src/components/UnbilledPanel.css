@@ -1,0 +1,102 @@
+/* Entry list */
+.unbilled-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  overflow: hidden;
+}
+
+.unbilled-card .card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.unbilled-card .card-title {
+  font-size: var(--text-base);
+}
+
+.unbilled-card .card-sub {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.unbilled-card .card-note {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  padding: 12px 16px 4px;
+}
+
+.unbilled-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+}
+
+.unbilled-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  border-radius: var(--radius);
+}
+
+.unbilled-row:hover {
+  background: var(--bg-subtle);
+}
+
+/*
+ * Wide enough for "1h 15m" on one line — at 52px it wrapped, which made the list
+ * look ragged and misaligned down the column.
+ */
+.unbilled-hours {
+  flex: 0 0 auto;
+  min-width: 66px;
+  font-weight: 700;
+  color: var(--warn);
+  font-size: var(--text-lg);
+  white-space: nowrap;
+}
+
+.unbilled-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.unbilled-desc {
+  display: block;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unbilled-meta {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unbilled-row .btn {
+  flex: 0 0 auto;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.unbilled-row:hover .btn,
+.unbilled-row:focus-within .btn {
+  opacity: 1;
+}
+
+@media (max-width: 1000px) {
+  .unbilled-list {
+    grid-template-columns: 1fr;
+  }
+}

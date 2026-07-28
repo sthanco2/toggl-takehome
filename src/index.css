@@ -1,111 +1,191 @@
+/* Focus runs Inter. Loaded from CDN to keep dependencies at zero — falls back to
+   the system stack cleanly if it doesn't resolve. */
+@import url('https://rsms.me/inter/inter.css');
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  /* Type — Focus body is Inter 14px / 500 / 1.43. The 500 weight is load-bearing:
+     it's why the real UI reads heavier than a default Inter build. */
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --text-xs: 0.6875rem;
+  --text-sm: 0.75rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
+  /* Plum / magenta primary, sampled from docs/reference/ */
+  --plum-900: #4a1f42;
+  --plum-800: #6d2c60;
+  --plum-700: #8f3a7e;
+  --plum-600: #a6479b;
+  --plum-500: #b85aa8;
+  --plum-300: #dba3d0;
+  --plum-200: #eecbe7;
+  --plum-100: #f7e4f2;
+  --plum-050: #fdf2fa;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  --ink-900: #17161a;
+  --ink-800: #2c2a31;
+  --ink-700: #45424b;
+  --ink-600: #635f6b;
+  --ink-500: #837f8c;
+  --ink-400: #a5a1ad;
+  --ink-300: #c9c6cf;
+  --ink-200: #e3e1e6;
+  --ink-150: #ebe9ee;
+  --ink-100: #f2f1f4;
+  --ink-050: #f8f7f9;
+  --white: #ffffff;
+
+  --bg-app: #ffffff;
+  --bg-sidebar: #f5f4f6;
+  --bg-subtle: #f8f7f9;
+  --border: #e3e1e6;
+  --border-strong: #c9c6cf;
+  --text-primary: var(--ink-900);
+  --text-secondary: var(--ink-600);
+  --text-muted: var(--ink-500);
+
+  --accent: var(--plum-600);
+  --accent-hover: var(--plum-700);
+  --accent-soft: var(--plum-100);
+  --accent-softer: var(--plum-050);
+
+  /* Status. Used sparingly — effective rate is the only place colour carries meaning. */
+  --good: #2f7d5b;
+  --good-soft: #e4f2ea;
+  --warn: #9a6414;
+  --warn-soft: #fbf0dc;
+  --bad: #a33a35;
+  --bad-soft: #fbe9e7;
+
+  /* Project swatches, matching the olive/amber Focus assigns by default */
+  --swatch-1: #9a8118;
+  --swatch-2: #b06d2c;
+  --swatch-3: #6d7f3a;
+  --swatch-4: #3f7d84;
+  --swatch-5: #7a5aa8;
+  --swatch-6: #a6477a;
+
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(23, 22, 26, 0.06);
+  --shadow: 0 2px 8px rgba(23, 22, 26, 0.08);
+  --shadow-md: 0 4px 16px rgba(23, 22, 26, 0.1);
+  --shadow-lg: 0 12px 40px rgba(23, 22, 26, 0.16);
+
+  --sidebar-w: 208px;
+
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 500;
+  line-height: 1.43;
+  color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
 }
 
 body {
   margin: 0;
+  background: var(--bg-app);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 500;
+  line-height: 1.43;
 }
 
 h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
+h2,
+h3,
+h4,
+p,
+figure {
   margin: 0;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  letter-spacing: -0.011em;
+  line-height: 1.25;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+::selection {
+  background: var(--plum-200);
+}
+
+/* Numeric columns shouldn't jitter as values change */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

@@ -1,0 +1,394 @@
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.btn-md {
+  padding: 8px 14px;
+}
+
+.btn-sm {
+  padding: 5px 10px;
+  font-size: var(--text-sm);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--white);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.btn-secondary {
+  background: var(--white);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--ink-050);
+}
+
+.btn-ghost {
+  color: var(--text-secondary);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--ink-100);
+  color: var(--text-primary);
+}
+
+.btn-danger {
+  background: var(--white);
+  border: 1px solid var(--border-strong);
+  color: var(--bad);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: var(--bad-soft);
+  border-color: var(--bad);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Modal */
+.modal-scrim {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 22, 26, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 50;
+  animation: fade 120ms ease;
+}
+
+.modal {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  animation: pop 140ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px 0;
+}
+
+.modal-title {
+  font-size: var(--text-xl);
+}
+
+.modal-close {
+  color: var(--text-secondary);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.modal-close:hover {
+  background: var(--ink-100);
+  color: var(--text-primary);
+}
+
+.modal-body {
+  padding: 20px 24px 24px;
+  overflow-y: auto;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.99);
+  }
+}
+
+/* Fields */
+.field {
+  display: block;
+}
+
+.field + .field,
+.field + .fieldset,
+.fieldset + .field,
+.fieldset + .fieldset {
+  margin-top: 18px;
+}
+
+.field-label,
+.fieldset-label {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.field-hint,
+.fieldset-hint {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--text-primary);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--ink-400);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 64px;
+}
+
+.input-prefixed {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--white);
+  overflow: hidden;
+}
+
+.input-prefixed:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.input-prefix,
+.input-suffix {
+  padding: 8px 10px;
+  color: var(--text-muted);
+  background: var(--ink-050);
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+
+.input-prefix {
+  border-right: 1px solid var(--border);
+}
+
+.input-suffix {
+  border-left: 1px solid var(--border);
+}
+
+.input-prefixed .input {
+  border: none;
+  border-radius: 0;
+}
+
+.input-prefixed .input:focus {
+  box-shadow: none;
+}
+
+/* Chips */
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  padding: 5px 11px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-strong);
+  background: var(--white);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  transition: all 120ms ease;
+}
+
+.chip:hover {
+  border-color: var(--ink-400);
+  color: var(--text-primary);
+}
+
+.chip.is-selected {
+  background: var(--accent-soft);
+  border-color: var(--plum-300);
+  color: var(--plum-800);
+}
+
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--ink-100);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pill.is-muted {
+  background: transparent;
+  border: 1px dashed var(--border-strong);
+  color: var(--ink-400);
+}
+
+/* Tooltip */
+.tip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink-400);
+  vertical-align: middle;
+  margin-left: 4px;
+}
+
+.tip:hover,
+.tip:focus-visible {
+  color: var(--text-secondary);
+}
+
+.tip-body {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 260px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--ink-900);
+  color: var(--white);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 120ms ease;
+  z-index: 20;
+  pointer-events: none;
+  box-shadow: var(--shadow-md);
+
+  /*
+   * Table headers set `white-space: nowrap` and uppercase their text, and a tooltip
+   * inside one inherits all of it — which forced the whole sentence onto a single
+   * line and blew it far past the 260px box. Every inherited text property has to be
+   * reset explicitly, not just the ones that happen to look wrong today.
+   */
+  white-space: normal;
+  text-transform: none;
+  letter-spacing: normal;
+  font-style: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+/*
+ * Right-aligned columns sit against the edge of the page, so a centre-anchored
+ * tooltip runs off it. Anchor those to the right instead.
+ */
+.th-right .tip-body,
+.col-num .tip-body {
+  left: auto;
+  right: -8px;
+  transform: none;
+}
+
+.tip:hover .tip-body,
+.tip:focus-visible .tip-body {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Provisional */
+.provisional {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+  background: var(--warn-soft);
+  color: var(--warn);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  padding: 56px 24px;
+}
+
+.empty-title {
+  font-size: var(--text-lg);
+  margin-bottom: 6px;
+}
+
+.empty-body {
+  color: var(--text-secondary);
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.empty-action {
+  margin-top: 20px;
+}
+
+/* Split bar */
+.splitbar {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-full);
+  background: var(--warn);
+  overflow: hidden;
+}
+
+.splitbar-billed {
+  display: block;
+  height: 100%;
+  background: var(--ink-300);
+  border-radius: var(--radius-full);
+}

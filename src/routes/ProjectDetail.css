@@ -1,0 +1,257 @@
+.project-detail {
+  padding: 0 24px 24px;
+}
+
+/* Header */
+.project-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0 12px;
+}
+
+.head-back {
+  display: inline-flex;
+  color: var(--text-secondary);
+  padding: 3px;
+  border-radius: var(--radius-sm);
+}
+
+.head-back:hover {
+  background: var(--ink-100);
+  color: var(--text-primary);
+}
+
+.project-heading {
+  font-size: var(--text-xl);
+}
+
+.head-client {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.head-client:hover {
+  background: var(--ink-100);
+}
+
+.head-more {
+  color: var(--text-secondary);
+  padding: 0 6px;
+  font-size: var(--text-lg);
+  line-height: 1;
+}
+
+.head-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Tabs */
+.project-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.project-tab {
+  padding: 10px 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.project-tab:hover {
+  color: var(--text-primary);
+}
+
+.project-tab.is-active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* Dashboard */
+.dash-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.dash-stats {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat-unit {
+  font-size: var(--text-lg);
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Revenue chart */
+.rev-chart {
+  display: flex;
+  gap: 10px;
+  height: 260px;
+}
+
+.rev-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  text-align: right;
+  padding-bottom: 26px;
+  flex: 0 0 auto;
+  min-width: 28px;
+}
+
+.rev-plot {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding-bottom: 26px;
+}
+
+.rev-plot svg {
+  width: 100%;
+  height: 100%;
+}
+
+.rev-grid {
+  stroke: var(--ink-150);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.rev-area {
+  fill: var(--plum-100);
+}
+
+.rev-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.rev-today {
+  stroke: var(--ink-300);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.rev-today-label {
+  position: absolute;
+  top: 0;
+  transform: translateX(6px);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.rev-xaxis {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26px;
+}
+
+.rev-xaxis span {
+  position: absolute;
+  top: 6px;
+  transform: translateX(-50%);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 6px;
+}
+
+.chart-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.chart-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+
+.chart-swatch.is-cost {
+  background: var(--bad);
+}
+
+.chart-swatch.is-revenue {
+  background: var(--accent);
+}
+
+/* Breakdown table */
+.dash-table .task-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--ink-300);
+  flex: 0 0 auto;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 14px;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.page-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+
+.page-arrow {
+  display: inline-flex;
+  color: var(--text-secondary);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.page-arrow:disabled {
+  color: var(--ink-300);
+  cursor: default;
+}
+
+.swatch-1 { color: var(--swatch-1); }
+.swatch-2 { color: var(--swatch-2); }
+.swatch-3 { color: var(--swatch-3); }
+.swatch-4 { color: var(--swatch-4); }
+.swatch-5 { color: var(--swatch-5); }
+.swatch-6 { color: var(--swatch-6); }

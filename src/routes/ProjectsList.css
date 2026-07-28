@@ -1,0 +1,89 @@
+.panel-subtoolbar {
+  padding: 0 24px 12px;
+}
+
+.pill-control.is-pressed {
+  background: var(--ink-150);
+  border-color: var(--ink-150);
+}
+
+.icon-button.has-star {
+  position: relative;
+}
+
+.corner-star {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  color: var(--ink-400);
+}
+
+.head-star {
+  color: var(--ink-400);
+  vertical-align: middle;
+}
+
+/* Projects table */
+.projects-table .col-check {
+  width: 40px;
+}
+
+.projects-table .col-check input {
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.projects-table .col-center {
+  text-align: center;
+}
+
+.project-row {
+  cursor: pointer;
+}
+
+.project-row:hover {
+  background: var(--accent-softer);
+}
+
+.project-cell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.project-name {
+  font-weight: 500;
+}
+
+.muted-cell {
+  color: var(--text-secondary);
+}
+
+.billable-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--plum-800);
+  font-weight: 700;
+}
+
+.unit {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.projects-table .is-over {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.swatch-1 { color: var(--swatch-1); }
+.swatch-2 { color: var(--swatch-2); }
+.swatch-3 { color: var(--swatch-3); }
+.swatch-4 { color: var(--swatch-4); }
+.swatch-5 { color: var(--swatch-5); }
+.swatch-6 { color: var(--swatch-6); }
