@@ -11,7 +11,7 @@ import {
 } from '../data/metrics';
 import { currentMember, defaultRange, members } from '../data/seed';
 import { formatHours, formatMoney, formatPercent, formatRate } from '../lib/format';
-import { EmptyState, ProvisionalTag, Tooltip } from '../components/ui';
+import { EmptyState, Tooltip } from '../components/ui';
 import {
   ApprovalIcon,
   ChevronDown,
@@ -479,7 +479,6 @@ function MemberRows({
                 <ClientIcon size={13} className="swatch-2" />
               )}
               <span className="row-label">{row.label}</span>
-              {row.isProvisional && <ProvisionalTag entryCount={row.entryCount} />}
             </td>
             <RateCells rollup={row} />
           </tr>
